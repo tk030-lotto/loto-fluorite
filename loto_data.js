@@ -44375,6 +44375,20 @@ const LOTO_INIT_DATA = {
   ],
   "miniloto": [
     {
+      "round": 1415,
+      "date": "2026-12-01",
+      "numbers": [
+        13,
+        14,
+        22,
+        24,
+        31
+      ],
+      "bonus": [
+        30
+      ]
+    },
+    {
       "round": 1414,
       "date": "2026-11-24",
       "numbers": [
