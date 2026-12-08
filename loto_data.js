@@ -1,6 +1,21 @@
 const LOTO_INIT_DATA = {
   "loto6": [
     {
+      "round": 2161,
+      "date": "2026-12-07",
+      "numbers": [
+        3,
+        9,
+        13,
+        21,
+        40,
+        41
+      ],
+      "bonus": [
+        18
+      ]
+    },
+    {
       "round": 2160,
       "date": "2026-12-03",
       "numbers": [
